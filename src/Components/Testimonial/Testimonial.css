@@ -1,0 +1,110 @@
+.testimonial-section {
+    background-color: #141410;
+    padding-top: 100px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 100px;
+}
+
+.testimonial-text span {
+    font-size: 24px;
+    font-style: italic;
+    font-family: "Caveat", cursive;
+    color: rgb(201, 243, 29);
+    margin: 0 auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.testimonial-line {
+    width: 80px;
+    height: 1px;
+    border-bottom: #c9f31d 1px solid;
+}
+
+.testimonial-text h2 {
+    font-size: 60px;
+    font-weight: 500;
+    color: #ffffff;
+    text-transform: capitalize;
+    text-align: center;
+    margin-top: 0px;
+}
+
+.testimonial-section1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #161917;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.img-clmn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+}
+
+.testimonial-section1-text{
+    padding: 62px;
+}
+
+.star-icons{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-bottom: 40px;
+}
+
+.star-icons i{
+    color: #ffa311;
+    font-size: 20px;
+}
+
+.testimonial-section1-text p{
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 40px;
+    margin-top: 0px;
+    font-style: italic;
+    line-height: 30px;
+}
+
+.shawn h4{
+    font-size: 24px; 
+    font-weight: 600;
+    font-family: "Kanit", sans-serif;
+    color: #c9f31d;
+    text-align: left;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+.testimonial-section1-text span{
+    color: #999999;
+    font-size: 18px;
+    font-family: "Kanit", sans-serif;
+}
+
+.more{
+    font-size: 24px;
+    font-weight: 600;
+    font-family: "Kanit", sans-serif;
+    color: #ffffff;
+    text-transform: capitalize;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.testimonial-img{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 25px;
+}
